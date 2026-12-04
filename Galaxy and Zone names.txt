@@ -1,0 +1,20 @@
+If you feel capable of doing so, rename the Galaxy/Zones before submitting.
+You can find them in the following places (some may not apply):
+
+- StageData folder name
+- StageData .arc filenames (and some .arc root names)
+- Zone names in the Galaxy's Scenario.arc file
+- RequireScenarioName inside GalaxyInfo.bcsv and ScenarioSwitch.bcsv
+- ScenarioData folder .reg filename
+- MessageData .arc filename and .msbt/.msbf filenames
+- The ObjectData/GalaxyInfoTexture .bti filename
+- GalaxyName, GalaxyNameShort and ScenarioName entries inside MessageData/SystemMessage.arc
+- ChangeSceneListInfo inside the Galaxy's/Zone's Map.arc file
+- The entries for StageBgmInfo.bcsv and ScenarioBgmInfo.bcsv
+
+Prepend your Discord user tag to all zones that belong to your level.
+(You may abbreviate your Discord user tag if it feels too long)
+
+Example:
+StarDustGalaxy > SY24_StarDustGalaxy
+ThrowTutorialZone > SY24_ThrowTutorialZone

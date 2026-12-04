@@ -1,0 +1,27 @@
+Filename                  STM Label          MBGM Label          BGM Label
+
+Normal (1 track, 2 channels)
+Comp_Slot_00_strm.ast     STM_COMP_SLOT00
+Comp_Slot_01_strm.ast     STM_COMP_SLOT01
+Comp_Slot_02_strm.ast     STM_COMP_SLOT02
+Comp_Slot_03_strm.ast     STM_COMP_SLOT03
+Comp_Slot_04_strm.ast     STM_COMP_SLOT04
+Comp_Slot_05_strm.ast     STM_COMP_SLOT05
+Comp_Slot_06_strm.ast     STM_COMP_SLOT06
+Comp_Slot_07_strm.ast     STM_COMP_SLOT07
+Comp_Slot_08_strm.ast     STM_COMP_SLOT08
+Comp_Slot_09_strm.ast     STM_COMP_SLOT09
+
+Multiple (2 tracks, 4 channels)
+Comp_Slot_10_multi.ast    STM_COMP_SLOT10    MBGM_COMP_SLOT10    BGM_COMP_CONTROL
+Comp_Slot_11_multi.ast    STM_COMP_SLOT11    MBGM_COMP_SLOT11    BGM_COMP_CONTROL
+Comp_Slot_12_multi.ast    STM_COMP_SLOT12    MBGM_COMP_SLOT12    BGM_COMP_CONTROL
+Comp_Slot_13_multi.ast    STM_COMP_SLOT13    MBGM_COMP_SLOT13    BGM_COMP_CONTROL
+Comp_Slot_14_multi.ast    STM_COMP_SLOT14    MBGM_COMP_SLOT14    BGM_COMP_CONTROL
+
+Polyphonic (3 tracks, 6 channels)
+Comp_Slot_15_poly.ast     STM_COMP_SLOT15    MBGM_COMP_SLOT15    BGM_COMP_CONTROL
+Comp_Slot_16_poly.ast     STM_COMP_SLOT16    MBGM_COMP_SLOT16    BGM_COMP_CONTROL
+Comp_Slot_17_poly.ast     STM_COMP_SLOT17    MBGM_COMP_SLOT17    BGM_COMP_CONTROL
+Comp_Slot_18_poly.ast     STM_COMP_SLOT18    MBGM_COMP_SLOT18    BGM_COMP_CONTROL
+Comp_Slot_19_poly.ast     STM_COMP_SLOT19    MBGM_COMP_SLOT19    BGM_COMP_CONTROL
